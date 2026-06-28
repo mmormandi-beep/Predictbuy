@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shoppers Revenue Prediction</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1 {
+            color: #0056b3;
+        }
+        h2 {
+            color: #0056b3;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Online Shoppers Revenue Prediction</h1>
+        <p>This project aims to predict whether an online shopper will generate revenue based on their browsing behavior and other characteristics. The analysis involves data loading, exploratory data analysis (EDA), data preprocessing for machine learning, and training a classification model.</p>
+
+        <div class="section">
+            <h2>Project Overview</h2>
+            <p>The dataset used is from the UCI Machine Learning Repository, focusing on sessions of online shoppers. Key steps include:</p>
+            <ul>
+                <li>Data loading and initial inspection using Pandas.</li>
+                <li>Exploratory Data Analysis to understand distributions and relationships between features and the target variable ('Revenue').</li>
+                <li>Data preprocessing, including one-hot encoding for categorical variables and conversion of boolean types.</li>
+                <li>Training a Random Forest Classifier to predict revenue generation.</li>
+                <li>Model evaluation using various metrics like Accuracy, Precision, Recall, F1-Score, and AUC-ROC.</li>
+                <li>Identification of important features influencing revenue prediction, such as 'PageValues', 'ExitRates', and 'ProductRelated_Duration'.</li>
+                <li>Development of a recommendation system based on predicted purchase probability.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Key Findings & Recommendations</h2>
+            <ul>
+                <li><strong>PageValues</strong> emerged as the most significant feature for predicting revenue, highlighting the importance of valuable page interactions.</li>
+                <li>High <strong>ExitRates</strong> and <strong>BounceRates</strong> are strong indicators of a low probability of conversion.</li>
+                <li>Sessions with longer <strong>ProductRelated_Duration</strong> and more <strong>ProductRelated</strong> pages visited tend to correlate with higher revenue.</li>
+                <li>The model provides a mechanism to segment users into high, medium, and low probability of purchase, allowing for targeted marketing strategies.</li>
+            </ul>
+            <p>Based on the prediction, customized actions can be taken for shoppers:</p>
+            <ul>
+                <li><strong>High probability:</strong> Facilitate checkout process, avoid unnecessary discounts.</li>
+                <li><strong>Medium probability:</strong> Offer incentives like discounts, free shipping, or reminder notifications.</li>
+                <li><strong>Low probability:</strong> Include in remarketing campaigns to re-engage.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Technologies Used</h2>
+            <ul>
+                <li>Python</li>
+                <li>Pandas (for data manipulation)</li>
+                <li>NumPy (for numerical operations)</li>
+                <li>Matplotlib & Seaborn (for data visualization)</li>
+                <li>Scikit-learn (for machine learning models)</li>
+                <li>UCI Machine Learning Repository API (for dataset fetching)</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
